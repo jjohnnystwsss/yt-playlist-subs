@@ -1,0 +1,33 @@
+# virtualenvs
+ytenv/
+whisperenv/
+venv/
+.venv/
+
+# working artifacts (per-run data, never commit)
+subs/
+member_subs/
+audio/
+whisper_out/
+titles.tsv
+config.json
+*.srt
+*.vtt
+*_transcripts.md
+whisper_srt/
+nocap_urls.txt
+member_urls.txt
+*.log
+
+# cookies — SENSITIVE, never commit
+cookies.txt
+*cookies*.txt
+www.youtube.com_cookies.txt
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# os
+.DS_Store

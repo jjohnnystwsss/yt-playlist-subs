@@ -1,0 +1,26 @@
+{
+  "_comment": "繁體中文教學/講座類清單的範例設定(以健身解剖學為例)。複製成 config.json 再改。",
+
+  "sub_langs": "zh-Hant.*,zh-TW,zh-Hans.*,zh",
+  "priority": ["zh-Hant", "zh-TW", "zh-Hant-zh-Hant", "zh-Hant-zh-TW", "zh-Hant-zh-CN", "zh-Hans", "zh"],
+  "manual_langs": ["zh-Hant"],
+
+  "whisper_language": "zh",
+  "whisper_model": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "initial_prompt": "以下是繁體中文的教學。常見詞彙:(把這個領域的專有名詞列在這裡,例如人名、術語、品牌;可大幅降低同音誤字)",
+  "corrections": {
+    "誤聽詞A": "正確詞A",
+    "誤聽詞B": "正確詞B"
+  },
+  "hallucination_phrases": [],
+
+  "title": "我的清單 — 逐字稿",
+  "channel": "頻道名 / 講者",
+  "dest": ".",
+
+  "titles_tsv": "titles.tsv",
+  "subs_dir": "subs",
+  "member_subs_dir": "member_subs",
+  "audio_dir": "audio",
+  "whisper_out_dir": "whisper_out"
+}

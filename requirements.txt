@@ -1,0 +1,8 @@
+# yt-dlp environment (subtitle + audio fetching, with browser impersonation to dodge 429).
+# Install into its own venv:  python3 -m venv ytenv && ./ytenv/bin/pip install -r requirements.txt
+yt-dlp[default]>=2025.1.1
+curl_cffi>=0.7.0
+
+# NOTE: faster-whisper is installed SEPARATELY into whisperenv, because its native deps
+# (ctranslate2 / PyAV) often lack wheels on the newest Python. Use Python 3.11:
+#   python3.11 -m venv whisperenv && ./whisperenv/bin/pip install "faster-whisper>=1.0.0"

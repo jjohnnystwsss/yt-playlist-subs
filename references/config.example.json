@@ -1,0 +1,24 @@
+{
+  "_comment": "Copy to config.json in your working folder and fill in. Every field has a sane default; leave blank if unsure and re-run after inspecting output (scripts are resumable). See references/config.md for full docs.",
+
+  "sub_langs": "en.*",
+  "priority": [],
+  "manual_langs": [],
+
+  "whisper_language": null,
+  "whisper_model": "deepdml/faster-whisper-large-v3-turbo-ct2",
+  "initial_prompt": "",
+  "corrections": {},
+  "hallucination_phrases": [],
+
+  "title": "My Playlist — Transcripts",
+  "channel": "",
+  "dest": ".",
+
+  "_paths_comment": "Relative to the working folder; usually leave as-is.",
+  "titles_tsv": "titles.tsv",
+  "subs_dir": "subs",
+  "member_subs_dir": "member_subs",
+  "audio_dir": "audio",
+  "whisper_out_dir": "whisper_out"
+}
