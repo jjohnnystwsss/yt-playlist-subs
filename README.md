@@ -1,6 +1,6 @@
 # yt-playlist-subs
 
-[![CI](https://github.com/USER/yt-playlist-subs/actions/workflows/ci.yml/badge.svg)](https://github.com/USER/yt-playlist-subs/actions/workflows/ci.yml)
+[![CI](https://github.com/jjohnnystwsss/yt-playlist-subs/actions/workflows/ci.yml/badge.svg)](https://github.com/jjohnnystwsss/yt-playlist-subs/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Turn **any YouTube playlist** into one clean, merged transcript — handling every caption
@@ -44,7 +44,7 @@ local Whisper for the gaps, and a hallucination guard for silent clips.
 ## Quickstart
 
 ```bash
-git clone https://github.com/USER/yt-playlist-subs
+git clone https://github.com/jjohnnystwsss/yt-playlist-subs
 cd yt-playlist-subs
 
 ./setup.sh                                   # creates ytenv + whisperenv, checks impersonation
@@ -100,7 +100,7 @@ This repo is also a Claude Code skill. Install it by cloning (or symlinking) int
 skills folder:
 
 ```bash
-git clone https://github.com/USER/yt-playlist-subs ~/.claude/skills/yt-playlist-subs
+git clone https://github.com/jjohnnystwsss/yt-playlist-subs ~/.claude/skills/yt-playlist-subs
 ```
 
 Then in Claude Code, a request like *"grab every video's transcript from this playlist"*
@@ -153,7 +153,7 @@ MIT — see [`LICENSE`](LICENSE).
 ### 快速開始
 
 ```bash
-git clone https://github.com/USER/yt-playlist-subs
+git clone https://github.com/jjohnnystwsss/yt-playlist-subs
 cd yt-playlist-subs
 ./setup.sh                                     # 建 ytenv + whisperenv,驗證模擬可用
 cp references/config.zh-example.json config.json   # 改語言 / Whisper 提示詞 / 校正字典
